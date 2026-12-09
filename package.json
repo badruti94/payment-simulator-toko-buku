@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "description": "Payment gateway tiruan pengganti Pakasir: membuat QR, menyimulasikan pembayaran, lalu memanggil webhook aplikasi.",
-  "main": "src/server.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
   "engines": {
     "node": ">=20"

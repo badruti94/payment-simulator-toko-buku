@@ -1,5 +1,5 @@
 import express from 'express';
-import { config } from './env.js';
+import { config } from './src/env.js';
 import {
   STATUS,
   createPayment,
@@ -8,8 +8,8 @@ import {
   findByOrder,
   list,
   markCompleted,
-} from './store.js';
-import { layout, listPage, payPage, resultPage } from './pages.js';
+} from './src/store.js';
+import { layout, listPage, payPage, resultPage } from './src/pages.js';
 
 const app = express();
 app.use(express.json());
